@@ -13,3 +13,7 @@ Welcome to the vc wiki!
 https://help.github.com/articles/configuring-a-remote-for-a-f
 
 https://help.github.com/articles/syncing-a-fork
+
+# Liens internes
+
+[Acteurs et Droits](Type-utilisateurs-et-Droit-actions)
